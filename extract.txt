@@ -1,0 +1,5 @@
+1. Loaded the chart page and parsed the inline JavaScript script in chart.html to extract the `points` array containing base64 data URL PNG images for each date code.
+2. Decoded each base64 PNG image (96x33 pixels) representing the tooltip display of the exact revenue.
+3. Segmented the digit glyphs by column ink bounding boxes and mapped each of the 10 unique glyph bitmap patterns to its corresponding digit (0 through 9).
+4. Reconstructed the exact whole-dollar revenue integer for each date code (D01 to D12).
+5. Cross-verified that each value matches the vertical bucket position via Math.round(value / 5000) == bucket.
